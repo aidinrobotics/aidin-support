@@ -34,8 +34,8 @@
       "en": "6-axis F/T Sensor (AFT-Mini, AFT200)"
     },
     "AIDIN-Hand leaflet": {
-      "ko": "로봇핸드 (AIDIN ROBOTICS Hand Gen1)",
-      "en": "Robot Hand (AIDIN ROBOTICS Hand Gen1)"
+      "ko": "로봇핸드 GEN1",
+      "en": "Robot Hand GEN1"
     },
     "ATSB Series Flyer": {
       "ko": "관절 토크 센서 (ATSB)",
@@ -226,8 +226,8 @@
       "en": "3-axis F/T Sensor (3FT2000)"
     },
     "AIDIN-Hand Gen1 Leaflet": {
-      "ko": "로봇핸드 (AIDIN ROBOTICS Hand Gen1)",
-      "en": "Robot Hand (AIDIN ROBOTICS Hand Gen1)"
+      "ko": "로봇핸드 GEN1",
+      "en": "Robot Hand GEN1"
     },
     "Panoradar+Smart Gripper Leaflet": {
       "ko": "스마트 그리퍼 솔루션 (Panoradar, SUSGRIP-FT)",
@@ -238,12 +238,24 @@
       "en": "Humanoid Solution (AIRO-DUO)"
     },
     "AIDIN HAND GEN2 Leaflet": {
-      "ko": "로봇핸드 (AIDIN HAND GEN2)",
-      "en": "Robot Hand (AIDIN HAND GEN2)"
+      "ko": "로봇핸드 GEN2",
+      "en": "Robot Hand GEN2"
     },
     "AIDIN GRIPPER Leaflet": {
-      "ko": "2지 그리퍼 (AIDIN GRIPPER)",
-      "en": "2-Finger Gripper (AIDIN GRIPPER)"
+      "ko": "2지 그리퍼",
+      "en": "2-Finger Gripper"
+    },
+    "AIRO-DUO Humanoid Solution Leaflet": {
+      "ko": "휴머노이드 솔루션 (AIRO-DUO)",
+      "en": "Humanoid Solution (AIRO-DUO)"
+    },
+    "AIRO-One Surface Finishing Solution Leaflet": {
+      "ko": "표면가공 솔루션 (AIRO-One)",
+      "en": "Surface Finishing Solution (AIRO-One)"
+    },
+    "AIRO-One Logistics Picking Solution Leaflet": {
+      "ko": "물류 피킹 솔루션 (AIRO-One)",
+      "en": "Logistics Picking Solution (AIRO-One)"
     }
   },
   "_출처": "브로슈어·리플렛 국·영 자료명: 하나 엑셀 자료실_브로슈어·리플렛_이름정리표_261028.xlsx (소리 확인 반영, OrthoForce 이름은 팀장님 확인 전 소리 추천안)"
