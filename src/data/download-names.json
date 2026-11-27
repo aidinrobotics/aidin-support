@@ -232,6 +232,18 @@
     "Panoradar+Smart Gripper Leaflet": {
       "ko": "스마트 그리퍼 솔루션 (Panoradar, SUSGRIP-FT)",
       "en": "Smart Gripper Solution (Panoradar, SUSGRIP-FT)"
+    },
+    "AIRO-DUO Humanoid Solution": {
+      "ko": "AIRO-DUO 휴머노이드 솔루션",
+      "en": "AIRO-DUO Humanoid Solution"
+    },
+    "AIDIN HAND GEN2 Leaflet": {
+      "ko": "로봇핸드 (AIDIN HAND GEN2)",
+      "en": "Robot Hand (AIDIN HAND GEN2)"
+    },
+    "AIDIN GRIPPER Leaflet": {
+      "ko": "2지 그리퍼 (AIDIN GRIPPER)",
+      "en": "2-Finger Gripper (AIDIN GRIPPER)"
     }
   },
   "_출처": "브로슈어·리플렛 국·영 자료명: 하나 엑셀 자료실_브로슈어·리플렛_이름정리표_261028.xlsx (소리 확인 반영, OrthoForce 이름은 팀장님 확인 전 소리 추천안)"
