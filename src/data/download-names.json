@@ -10,12 +10,12 @@
       "en": "AIDIN ROBOTICS Brochure"
     },
     "AIRO-One Solution for Surface Finishing": {
-      "ko": "AIRO-One 표면가공 솔루션",
-      "en": "AIRO-One Solution for Surface Finishing"
+      "ko": "표면가공 솔루션 (AIRO-One)",
+      "en": "Surface Finishing Solution (AIRO-One)"
     },
     "AIRO-One Solution for Logistics Leaflet": {
-      "ko": "AIRO-One 물류 피킹 솔루션",
-      "en": "AIRO-One Solution for Logistics"
+      "ko": "물류 피킹 솔루션 (AIRO-One)",
+      "en": "Logistics Picking Solution (AIRO-One)"
     },
     "3-axis FT sensor": {
       "ko": "3축 힘/토크 센서 (3FT2000)",
@@ -194,12 +194,12 @@
       "en": "6-axis F/T Sensor, Wrist Type (AFT150-D50)"
     },
     "AIRO-One Logistics Leaflet": {
-      "ko": "AIRO-One 물류 피킹 솔루션",
-      "en": "AIRO-One Solution for Logistics"
+      "ko": "물류 피킹 솔루션 (AIRO-One)",
+      "en": "Logistics Picking Solution (AIRO-One)"
     },
     "AIRO-One Surface Finishing Leaflet": {
-      "ko": "AIRO-One 표면가공 솔루션",
-      "en": "AIRO-One Solution for Surface Finishing"
+      "ko": "표면가공 솔루션 (AIRO-One)",
+      "en": "Surface Finishing Solution (AIRO-One)"
     },
     "OrthoForce Leaflet": {
       "ko": "치아 교정력 측정 장비 (OrthoForce)",
@@ -234,8 +234,8 @@
       "en": "Smart Gripper Solution (Panoradar, SUSGRIP-FT)"
     },
     "AIRO-DUO Humanoid Solution": {
-      "ko": "AIRO-DUO 휴머노이드 솔루션",
-      "en": "AIRO-DUO Humanoid Solution"
+      "ko": "휴머노이드 솔루션 (AIRO-DUO)",
+      "en": "Humanoid Solution (AIRO-DUO)"
     },
     "AIDIN HAND GEN2 Leaflet": {
       "ko": "로봇핸드 (AIDIN HAND GEN2)",
