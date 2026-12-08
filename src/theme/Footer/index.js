@@ -13,6 +13,7 @@ const L = {
 export default function Footer() {
   const { siteConfig } = useDocusaurusContext();
   const H = siteConfig.customFields.HOMEPAGE_URL;
+  const P = siteConfig.customFields.PRIVACY_URL;
   const loc = useLocale();
   const l = L[loc];
   const slug = useSlug();
@@ -71,7 +72,7 @@ export default function Footer() {
           <div className="aidin-container">
             <strong>{l.corpName}</strong>
             <span className="bar" aria-hidden="true" />
-            <a href={H}>{l.privacy}</a>
+            <a href={P} className="aidin-footer__privacy">{l.privacy}</a>
             <span className="bar light" aria-hidden="true" />
             <a href={H}>{l.terms}</a>
             <span className="bar light" aria-hidden="true" />
