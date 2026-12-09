@@ -13,8 +13,8 @@ const L = {
 export default function Footer() {
   const { siteConfig } = useDocusaurusContext();
   const H = siteConfig.customFields.HOMEPAGE_URL;
-  const P = siteConfig.customFields.PRIVACY_URL;
   const loc = useLocale();
+  const P = loc === 'en' ? siteConfig.customFields.PRIVACY_URL_EN : siteConfig.customFields.PRIVACY_URL;
   const l = L[loc];
   const slug = useSlug();
   const showBand = slug !== '/as' && !slug.startsWith('/search');

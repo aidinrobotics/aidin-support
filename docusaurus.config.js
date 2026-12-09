@@ -10,6 +10,7 @@ const SHOP_URL = 'https://shop.aidinrobotics.co.kr/';
 const HOMEPAGE_URL = 'https://www.aidinrobotics.co.kr';
 // 개인정보처리방침: 홈페이지 방침 페이지로 연결 (새 홈페이지 게시 후 주소가 바뀌면 여기만 고친다)
 const PRIVACY_URL = 'https://www.aidinrobotics.co.kr/privacypolicy';
+const PRIVACY_URL_EN = 'https://www.aidinrobotics.co.kr/en/privacypolicy';
 // 언어별 사이트 이름 (링크 공유·브라우저 탭에 표시)
 const IS_EN = process.env.DOCUSAURUS_CURRENT_LOCALE === 'en';
 
@@ -27,7 +28,7 @@ const config = {
     format: 'detect',
     hooks: { onBrokenMarkdownLinks: 'warn', onBrokenMarkdownImages: 'warn' },
   },
-  customFields: { SHOP_URL, HOMEPAGE_URL, PRIVACY_URL },
+  customFields: { SHOP_URL, HOMEPAGE_URL, PRIVACY_URL, PRIVACY_URL_EN },
   clientModules: ['./src/clientModules/fixes.js'],
 
   i18n: {
