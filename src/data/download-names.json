@@ -113,6 +113,14 @@
       "ko": "초소형 6축 힘/토크 센서 (AFT20, AFT50, AFT100)",
       "en": "Miniature 6-Axis F/T Sensor (AFT20, AFT50, AFT100)"
     },
+    "3FT2000": {
+      "ko": "3축 힘/토크 센서 (3FT2000)",
+      "en": "3-Axis F/T Sensor (3FT2000)"
+    },
+    "3FT2000 Drawing": {
+      "ko": "3축 힘/토크 센서 (3FT2000)",
+      "en": "3-Axis F/T Sensor (3FT2000)"
+    },
     "AFT20,50,100": {
       "ko": "초소형 6축 힘/토크 센서 (AFT20, AFT50, AFT100)",
       "en": "Miniature 6-Axis F/T Sensor (AFT20, AFT50, AFT100)"
