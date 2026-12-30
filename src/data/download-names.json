@@ -113,6 +113,14 @@
       "ko": "초소형 6축 힘/토크 센서 (AFT20, AFT50, AFT100)",
       "en": "Miniature 6-Axis F/T Sensor (AFT20, AFT50, AFT100)"
     },
+    "AFT20,50,100": {
+      "ko": "초소형 6축 힘/토크 센서 (AFT20, AFT50, AFT100)",
+      "en": "Miniature 6-Axis F/T Sensor (AFT20, AFT50, AFT100)"
+    },
+    "AFT20-D15": {
+      "ko": "초소형 6축 힘/토크 센서 (AFT20-D15)",
+      "en": "Miniature 6-Axis F/T Sensor (AFT20-D15)"
+    },
     "AFT20-D15 3D STEP": {
       "ko": "초소형 6축 힘/토크 센서 (AFT20-D15)",
       "en": "Miniature 6-Axis F/T Sensor (AFT20-D15)"
